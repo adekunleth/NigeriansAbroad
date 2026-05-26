@@ -95,7 +95,3 @@ XenForo 2.3 self-hosted · Cloudways-managed DigitalOcean · Cloudflare edge · 
 Architecture documentation, custom add-on code, decision log, and reference datasets are maintained in a private repository.
 
 ---
-
-## About
-
-[Adekunle] — Product Manager, [Sydney]
