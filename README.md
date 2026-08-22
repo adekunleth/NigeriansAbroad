@@ -1,6 +1,6 @@
 # NigeriansAbroad
 
-A community platform for the Nigerian diaspora — replacing fragmented WhatsApp groups and unsearchable Facebook communities with a structured, verified, persistent home. Currently serving Australia, Canada, and the United Kingdom.
+A community platform for the Nigerian diaspora — complementing fragmented WhatsApp groups and unsearchable Facebook communities with a structured, verified, persistent home. Currently serving Australia, Canada, and the United Kingdom.
 
 **Status:** In active development · pre-launch
 **Built by:** Adekunle AD
